@@ -1,0 +1,26 @@
+# GUI Framework
+PySide6>=6.6.0
+
+# Computer Vision and AI
+ultralytics>=8.0.0
+opencv-python>=4.8.0
+torch>=2.0.0
+torchvision>=0.15.0
+
+# NSFW Detection
+nudenet>=2.0.9
+
+# OCR and Text Processing
+pytesseract>=0.3.10
+Pillow>=10.0.0
+
+# NLP
+spacy>=3.7.0
+transformers>=4.35.0
+
+# PDF Generation
+reportlab>=4.0.0
+
+# Utilities
+python-magic>=0.4.27
+tqdm>=4.66.0

@@ -1,0 +1,63 @@
+{
+  "threat_keywords": [
+    "kill",
+    "murder",
+    "attack",
+    "bomb",
+    "explosive",
+    "weapon",
+    "gun",
+    "knife",
+    "violence",
+    "threat",
+    "harm",
+    "hurt",
+    "drug",
+    "cocaine",
+    "heroin",
+    "meth",
+    "marijuana",
+    "suicide",
+    "self-harm",
+    "death"
+  ],
+  "yolo_confidence_threshold": 0.5,
+  "nsfw_threshold": 0.6,
+  "supported_image_formats": [
+    ".jpg",
+    ".jpeg",
+    ".png",
+    ".bmp",
+    ".tiff",
+    ".webp"
+  ],
+  "supported_video_formats": [
+    ".mp4",
+    ".avi",
+    ".mov",
+    ".mkv",
+    ".wmv",
+    ".flv"
+  ],
+  "supported_document_formats": [
+    ".pdf",
+    ".doc",
+    ".docx",
+    ".txt",
+    ".rtf"
+  ],
+  "suspicious_extensions": [
+    ".exe",
+    ".bat",
+    ".cmd",
+    ".scr",
+    ".com",
+    ".pif"
+  ],
+  "max_file_size_mb": 100,
+  "ocr_languages": [
+    "eng"
+  ],
+  "report_format": "pdf",
+  "output_directory": "reports"
+}
